@@ -9,9 +9,9 @@ Program umożliwia nagranie komendy głosowej oraz jej przetworzenia na tzw. Rou
 
 **Kolejność czynności**
 
-•	Nagranie komendy głosowej
+ •	Nagranie komendy głosowej
 
-•	Konwersja pliku dźwiękowego WAV do  FLAC
+ •	Konwersja pliku dźwiękowego WAV do  FLAC
 
              Channels       : 2
              Sample Rate    : 44100
@@ -19,13 +19,13 @@ Program umożliwia nagranie komendy głosowej oraz jej przetworzenia na tzw. Rou
              Sample Encoding: 32-bit Float
 
 
-•	Przetworzenie przez Google Speech V2
+ •	Przetworzenie przez Google Speech V2
 
-•	Odebranie informacji zwrotnej w postaci JSON
+ •	Odebranie informacji zwrotnej w postaci JSON
 
-•	Parsowanie komendy w postaci tekstowej na Route Code (Java)
+ •	Parsowanie komendy w postaci tekstowej na Route Code (Java)
 
-•	Wygenerowanie pliku Route Code z kodem trasy dla UNITY
+ •	Wygenerowanie pliku Route Code z kodem trasy dla UNITY
 
 
 **Składnia komend**
@@ -41,19 +41,19 @@ Program umożliwia nagranie komendy głosowej oraz jej przetworzenia na tzw. Rou
 
 **Autorzy**
 
-_@ Aleksander Bińczyk_ github.com/moheron
+_@ [Aleksander Bińczyk](https://github.com/moheron)_
 
 _@ Mateusz Kociszewski_
 
-_@ Maciej Nowakowski_ github.com/mickeyMike
+_@ [Maciej Nowakowski](https://github.com/mickeyMike)_
 
 
 **Zasoby wykorzystane w programie**
 
-Newtonsoft Json.NET http://www.newtonsoft.com/json
+[Newtonsoft Json.NET ](http://www.newtonsoft.com/json)
 
-CUETools http://www.cuetools.net/wiki/Main_Page
+[CUETools](http://www.cuetools.net/wiki/Main_Page)
 
-NAudi .NET http://naudio.codeplex.com/license
+[NAudi .NET ](http://naudio.codeplex.com/license)
 
-Google Speech API v2 https://github.com/gillesdemey/google-speech-v2
+[Google Speech API v2 ](https://github.com/gillesdemey/google-speech-v2)
