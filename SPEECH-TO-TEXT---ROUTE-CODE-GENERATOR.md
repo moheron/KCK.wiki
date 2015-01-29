@@ -43,7 +43,7 @@ Program umożliwia nagranie komendy głosowej oraz jej przetworzenia na tzw. Rou
 
 _@ [Aleksander Bińczyk](https://github.com/moheron)_
 
-_@ Mateusz Kociszewski_
+_@ [Mateusz Kociszewski](https://github.com/Xaroun)_
 
 _@ [Maciej Nowakowski](https://github.com/mickeyMike)_
 
