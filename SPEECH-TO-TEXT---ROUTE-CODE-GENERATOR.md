@@ -41,11 +41,11 @@ Program umożliwia nagranie komendy głosowej oraz jej przetworzenia na tzw. Rou
 
 **Autorzy**
 
-_@ Aleksander_ github.com/moheron
+_@ Aleksander Bińczyk_ github.com/moheron
 
-_@ Mateusz_
+_@ Mateusz Kociszewski_
 
-_@ Maciej_ github.com/mickeyMike
+_@ Maciej Nowakowski_ github.com/mickeyMike
 
 
 **Zasoby wykorzystane w programie**
