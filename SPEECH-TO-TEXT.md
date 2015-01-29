@@ -30,9 +30,9 @@ Program umożliwia nagranie komendy głosowej oraz jej przetworzenia na tzw. Rou
 
 **Składnia komend**
 
-Weź karton z regału **XXXXXX** i przenieś na pole **YYYYYY**.
+         Weź karton z regału XXXXXX i przenieś na pole YYYYYY.
 
-Na pole **YYYYYY** połóż karton za regału **XXXXXX**.
+         Na pole YYYYYY połóż karton za regału XXXXXX.
 
 
 **XXXXXX** = {_lewego, środkowego, prawego_}
@@ -41,11 +41,11 @@ Na pole **YYYYYY** połóż karton za regału **XXXXXX**.
 
 **Autorzy**
 
-_@ Bińczyk Aleksander_ github.com/moheron
+_@ Aleksander_ github.com/moheron
 
-_@ Kociszewski Mateusz_
+_@ Mateusz_
 
-_@ Nowakowski Maciej_ github.com/mickeyMike
+_@ Maciej_ github.com/mickeyMike
 
 
 **Zasoby wykorzystane w programie**
