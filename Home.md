@@ -1,1 +1,1 @@
-Welcome to the KCK wiki!
+https://github.com/moheron/KCK/wiki/SPEECH-TO-TEXT---ROUTE-CODE-GENERATOR
