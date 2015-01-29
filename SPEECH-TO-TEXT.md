@@ -41,11 +41,11 @@ Na pole **YYYYYY** połóż karton za regału **XXXXXX**.
 
 **Autorzy**
 
-_@ Bińczyk Aleksander_
+_@ Bińczyk Aleksander_ github.com/moheron
 
 _@ Kociszewski Mateusz_
 
-_@ Nowakowski Maciej_
+_@ Nowakowski Maciej_ github.com/mickeyMike
 
 
 **Zasoby wykorzystane w programie**
